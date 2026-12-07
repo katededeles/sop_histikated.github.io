@@ -170,15 +170,6 @@ delivering accurate and efficient work.
 </div>
 </section>
 
-<section id="contact">
-<h2>Contact</h2>
-<p><strong>Name:</strong> Kate Dedeles</p>
-<p><strong>Location:</strong> Aklan, Philippines</p>
-<p><strong>Professional Interest:</strong> Open to suitable career opportunities.</p>
-</section>
-
-</div>
-
 <footer>
 <p>© 2026 Kate Dedeles | Professional Portfolio</p>
 </footer>
