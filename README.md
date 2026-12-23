@@ -1,178 +1,249 @@
-# sop_histikated.github.io
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kate Dedeles | Professional Portfolio</title>
-<meta name="description" content="Professional portfolio of Kate Dedeles, an experienced professional in accounting operations, bookkeeping, inventory, and hotel administration.">
+
+<title>Who Is Kate Dedeles? | Accountant & Digital Creator</title>
+
+<meta name="description" content="Discover Kate Dedeles, a Filipino accounting professional and digital creator known for her professional journey, financial expertise, and online presence.">
+
+<meta name="author" content="Kate Dedeles">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080808">
+
+<link rel="canonical" href="https://katededeles.github.io/sop_histikated/">
+
+<meta property="og:title" content="Kate Dedeles | Professional Profile">
+<meta property="og:description" content="Meet Kate Dedeles, Filipino accountant and digital creator.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://katededeles.github.io/sop_histikated/">
+<meta property="og:image" content="https://katededeles.github.io/sop_histikated/katededeles.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Kate Dedeles",
+    "url": "https://katededeles.github.io/sop_histikated/",
+    "image": "https://katededeles.github.io/sop_histikated/katededeles.png",
+    "jobTitle": "Accountant",
+    "description": "Filipino accounting professional and digital creator.",
+    "sameAs": [
+      "https://www.facebook.com/kate",
+      "https://www.instagram.com/sop_histikated/",
+      "https://www.tiktok.com/@sop.histikated"
+    ]
+  }
+}
+</script>
+
 <style>
-* {box-sizing:border-box;scroll-behavior:smooth}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
- margin:0;
- font-family:Arial,sans-serif;
- background:#f8f6f2;
- color:#292929;
- line-height:1.7;
+  background: #080808;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
 }
+
 header {
- background:#172b35;
- color:white;
- padding:65px 20px;
- text-align:center;
+  text-align: center;
+  padding: 75px 20px 55px;
+  border-bottom: 1px solid #b8964b;
 }
-header h1 {font-family:Georgia,serif;font-size:42px;margin:0}
-header p {color:#d8c6a3;letter-spacing:2px}
-nav {
- background:#fff;
- padding:16px;
- text-align:center;
- position:sticky;
- top:0;
- box-shadow:0 2px 8px #ddd;
+
+.gold {
+  color: #d4af62;
 }
-nav a {
- color:#172b35;
- text-decoration:none;
- margin:0 12px;
- font-size:14px;
- font-weight:bold;
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 7vw, 65px);
+  letter-spacing: 5px;
+  margin-bottom: 10px;
 }
-.container {max-width:900px;margin:auto;padding:30px 22px}
-section {
- background:white;
- margin:22px 0;
- padding:30px;
- border-radius:12px;
- box-shadow:0 3px 15px #00000008;
+
+header p {
+  color: #c7b58d;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 12px;
 }
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  padding: 45px 25px;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.profile img {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #c9a44e;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
 h2 {
- color:#9b7946;
- font-family:Georgia,serif;
- border-bottom:1px solid #e8dfd2;
- padding-bottom:10px;
+  font-family: Georgia, serif;
+  color: #d4af62;
+  font-size: 27px;
+  margin-bottom: 18px;
 }
-.job {margin-bottom:24px}
-.job h3 {margin-bottom:2px;color:#172b35}
-.date {color:#9b7946;font-size:14px}
-ul {padding-left:22px}
-.skills {
- display:flex;
- flex-wrap:wrap;
- gap:10px;
+
+section {
+  margin-bottom: 45px;
 }
-.skills span {
- background:#f1ece3;
- color:#35434a;
- padding:8px 14px;
- border-radius:20px;
- font-size:14px;
+
+section p {
+  color: #c9c9c9;
+  margin-bottom: 15px;
 }
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.socials a {
+  text-decoration: none;
+  color: #d4af62;
+  border: 1px solid #a88945;
+  padding: 11px 22px;
+  border-radius: 30px;
+  transition: .3s;
+}
+
+.socials a:hover {
+  background: #d4af62;
+  color: #080808;
+}
+
 footer {
- background:#172b35;
- color:white;
- text-align:center;
- padding:25px;
+  border-top: 1px solid #5d4b29;
+  text-align: center;
+  padding: 25px;
+  color: #888;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  header { padding: 55px 15px; }
+  .container { padding: 35px 20px; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>Kate Dedeles</h1>
-<p>ACCOUNTING • ADMINISTRATION • OPERATIONS</p>
-<div>Experienced Professional</div>
+  <h1>Kate <span class="gold">Dedeles</span></h1>
+  <p>Accountant | Digital Creator</p>
 </header>
 
-<nav>
-<a href="#about">About</a>
-<a href="#experience">Experience</a>
-<a href="#education">Education</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-</nav>
+<main class="container">
 
-<div class="container">
+  <div class="profile">
+    <img src="katededeles.png" alt="Kate Dedeles - Filipino Accountant">
+    <h2>Meet <span class="gold">Kate Dedeles</span></h2>
+    <p>Accounting Professional & Digital Creator</p>
+  </div>
 
-<section id="about">
-<h2>About Me</h2>
-<p>
-I am an experienced professional with a background in
-accounting operations, bookkeeping, financial reporting,
-inventory management, and customer service.
-I am detail-oriented, adaptable, and committed to
-delivering accurate and efficient work.
-</p>
-</section>
+  <section>
+    <h2>Who Is Kate Dedeles?</h2>
 
-<section id="experience">
-<h2>Work Experience</h2>
+    <p>
+      Kate Dedeles is a Filipino accountant and digital creator
+      whose professional journey reflects a combination of
+      financial expertise, business knowledge, and creativity.
+    </p>
 
-<div class="job">
-<h3>Accountant – Henann Group of Resorts</h3>
-<div class="date">February 2024 – Present</div>
-<ul>
-<li>Prepare daily sales reports and cash reconciliations.</li>
-<li>Handle bookkeeping and financial reports.</li>
-<li>Perform monthly kitchen, dining, restaurant, and bar inventory.</li>
-<li>Process billing, encoding, and account reconciliation.</li>
-<li>Assist with daily accounting and administrative operations.</li>
-</ul>
-</div>
+    <p>
+      With professional experience in accounting, financial
+      reporting, cash reconciliation, bookkeeping, inventory
+      management, and daily financial operations, she has
+      developed a strong foundation in the accounting field.
+    </p>
 
-<div class="job">
-<h3>Cashier / Head Cashier – Gaisano Grand Sara</h3>
-<div class="date">January 2023 – January 2024</div>
-<ul>
-<li>Handled daily cash transactions and cashier operations.</li>
-<li>Promoted to Head Cashier after three months.</li>
-<li>Assisted with cash monitoring and daily reports.</li>
-</ul>
-</div>
+    <p>
+      Beyond her professional career, Kate also maintains an
+      online presence through social media, where she shares
+      her interests, personality, and creative side.
+    </p>
+  </section>
 
-<div class="job">
-<h3>Call Center Agent – Trualliant</h3>
-<div class="date">2022 – 2023</div>
-<ul>
-<li>Handled sales-related customer interactions.</li>
-<li>Communicated with customers professionally.</li>
-<li>Worked toward sales targets and service goals.</li>
-</ul>
-</div>
-</section>
+  <section>
+    <h2>Professional Background</h2>
 
-<section id="education">
-<h2>Education</h2>
-<div class="job">
-<h3>Senior High School – ABM Strand</h3>
-<div class="date">Graduated: 2018</div>
-</div>
-<div class="job">
-<h3>Northern Iloilo State University</h3>
-<div class="date">Graduated: 2022</div>
-</div>
-</section>
+    <p>
+      Kate has developed practical experience in accounting
+      and financial operations, including sales monitoring,
+      financial documentation, account reconciliation,
+      inventory control, billing, and reporting.
+    </p>
 
-<section id="skills">
-<h2>Skills</h2>
-<div class="skills">
-<span>Bookkeeping</span>
-<span>Cash Reconciliation</span>
-<span>Financial Reporting</span>
-<span>Inventory Management</span>
-<span>Microsoft Excel</span>
-<span>Microsoft Word</span>
-<span>Google Sheets</span>
-<span>Data Encoding</span>
-<span>Customer Service</span>
-<span>Administrative Support</span>
-</div>
-</section>
+    <p>
+      Her professional background combines administrative
+      discipline, financial accuracy, and hands-on experience
+      in the hospitality and business sectors.
+    </p>
+  </section>
+
+  <section>
+    <h2>Digital Presence</h2>
+
+    <p>
+      Outside her professional work, Kate is also active on
+      social media platforms, connecting with an online
+      audience through her personal digital identity.
+    </p>
+
+    <div class="socials">
+      <a href="https://www.facebook.com/kate" target="_blank" rel="noopener noreferrer">Facebook</a>
+
+      <a href="https://www.instagram.com/sop_histikated/" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+      <a href="https://www.tiktok.com/@sop.histikated" target="_blank" rel="noopener noreferrer">TikTok</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>About Her</h2>
+
+    <p>
+      Kate Dedeles represents a blend of professionalism,
+      ambition, creativity, and continuous personal growth.
+      Her journey reflects her commitment to developing
+      her career while building her own identity online.
+    </p>
+  </section>
+
+</main>
 
 <footer>
-<p>© 2026 Kate Dedeles | Professional Portfolio</p>
+  <p>© 2026 Kate Dedeles. All Rights Reserved.</p>
+  <p class="gold">Professional Profile</p>
 </footer>
 
 </body>
 </html>
+```
